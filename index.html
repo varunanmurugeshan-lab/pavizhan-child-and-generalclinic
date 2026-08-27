@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pavizhan Child & General Clinic | Pediatric Care</title>
+  <meta name="description" content="Pavizhan Child & General Clinic offers expert pediatric and general medical care. Specializing in child health, vaccination, neonatal care, and family medicine." />
+  <meta name="keywords" content="pediatric clinic, child specialist, vaccination, neonatal care, general physician, child doctor, Pavizhan clinic" />
+  <meta property="og:title" content="Pavizhan Child & General Clinic" />
+  <meta property="og:description" content="Caring for Every Generation with Compassion and Excellence" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== EMERGENCY BANNER ===== -->
+  <div class="emergency-banner" id="emergencyBanner">
+    <i class="fas fa-ambulance"></i>
+    <span>Emergency Consultation Available &nbsp;|&nbsp; Call: <a href="tel:+919092559911">+91 90925 59911</a></span>
+    <button class="banner-close" id="bannerClose" aria-label="Close banner"><i class="fas fa-times"></i></button>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo" aria-label="Pavizhan Clinic Home">
+        <div class="logo-img-wrap">
+          <img src="logo.png" alt="Pavizhan Clinic Logo" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="logo-icon-fallback"><i class="fas fa-stethoscope"></i></div>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Pavizhan</span>
+          <span class="logo-sub">Child & General Clinic</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a href="#home"     class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about"    class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#doctor"   class="nav-link" role="menuitem">Doctor</a></li>
+        <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+        <li role="none"><a href="#why-us"   class="nav-link" role="menuitem">Why Us</a></li>
+        <li role="none"><a href="#gallery"  class="nav-link" role="menuitem">Gallery</a></li>
+        <li role="none"><a href="#contact"  class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/919092559911?text=Hello%20Doctor%2C%0AI%20would%20like%20to%20book%20an%20appointment."
+         target="_blank" class="btn btn-primary nav-cta" aria-label="Book Appointment on WhatsApp">
+        <i class="fas fa-calendar-check"></i> Book Appointment
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home" aria-label="Hero Section">
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right">
+        <div class="hero-eyebrow">
+          <i class="fas fa-stethoscope"></i> Trusted Pediatric Care
+        </div>
+        <h1 class="hero-title">
+          Pavizhan Child &amp;<br />
+          <span class="highlight">General Clinic</span>
+        </h1>
+        <p class="hero-tagline">Caring for Every Generation with<br /><strong>Compassion and Excellence</strong></p>
+        <p class="hero-desc">Expert pediatric and general medical care for your children and family. From newborns to teens — we're with you every step of the way.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/919092559911?text=Hello%20Doctor%2C%0AI%20would%20like%20to%20book%20an%20appointment."
+             target="_blank" class="btn btn-white btn-lg" aria-label="Book Appointment via WhatsApp">
+            <i class="fas fa-calendar-check"></i> Book Appointment
+          </a>
+          <a href="tel:+919092559911" class="btn btn-outline-white btn-lg" aria-label="Call the clinic">
+            <i class="fas fa-phone"></i> Call Now
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><i class="fas fa-user-md"></i><span>Expert Doctor</span></div>
+          <div class="trust-item"><i class="fas fa-heart"></i><span>Compassionate Care</span></div>
+          <div class="trust-item"><i class="fas fa-clock"></i><span>Mon–Sat 9AM–8PM</span></div>
+        </div>
+      </div>
+
+      <div class="hero-image" data-aos="fade-left">
+        <div class="hero-img-wrapper">
+          <div class="hero-logo-card">
+            <img src="logo.png" alt="Pavizhan Child & General Clinic" class="hero-logo-img"
+                 onerror="this.src='https://placehold.co/400x400/0E6B6B/FFFFFF?text=Pavizhan+Clinic'" />
+          </div>
+          <div class="hero-float-badge">
+            <div class="badge-icon"><i class="fas fa-baby"></i></div>
+            <div class="badge-text">
+              <strong>Child Specialist</strong>
+              <span>Trusted Pediatrics</span>
+            </div>
+          </div>
+          <div class="hero-float-badge2">
+            <div class="badge-icon"><i class="fas fa-shield-heart"></i></div>
+            <div class="badge-text">
+              <strong>Sunday Emergency</strong>
+              <span>Always Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section section" id="about" aria-label="About Pavizhan Clinic">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right">
+          <div class="about-img-frame">
+            <img src="logo.png" alt="Pavizhan Child and General Clinic"
+                 onerror="this.src='https://placehold.co/380x380/0E6B6B/FFFFFF?text=Pavizhan'" />
+          </div>
+          <div class="about-badge">
+            <i class="fas fa-award"></i>
+            <span>Trusted<br/>Healthcare</span>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <div class="section-header">
+            <span class="section-tag"><i class="fas fa-hospital"></i> About Us</span>
+            <h2 class="section-title">Welcome to <span>Pavizhan</span> Child &amp; General Clinic</h2>
+            <p class="section-subtitle">Delivering quality healthcare with kindness, professionalism, and patient-centered care.</p>
+          </div>
+          <p class="about-lead">Pavizhan Child & General Clinic provides compassionate and evidence-based healthcare for children and families.</p>
+          <p class="about-body">We focus on preventive care, child development, vaccination, nutrition, neonatal care, and general medical consultation. Our mission is to deliver quality healthcare with kindness, professionalism, and a patient-first approach.</p>
+          <div class="about-features">
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Evidence-Based Treatment</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Child-Friendly Environment</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Preventive Healthcare Focus</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Family-Centered Approach</span></div>
+          </div>
+          <div class="about-actions">
+            <a href="https://wa.me/919092559911?text=Hello%20Doctor%2C%0AI%20would%20like%20to%20book%20an%20appointment."
+               target="_blank" class="btn btn-primary">
+              <i class="fas fa-calendar-check"></i> Book Appointment
+            </a>
+            <a href="#contact" class="btn btn-ghost"><i class="fas fa-map-marker-alt"></i> Find Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOCTOR SECTION ===== -->
+  <section class="doctor-section section" id="doctor" aria-label="Meet the Doctor">
+    <div class="container">
+      <div class="section-header centered" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-user-md"></i> Our Doctor</span>
+        <h2 class="section-title">Meet Our <span>Specialist</span></h2>
+        <p class="section-subtitle">Expert, compassionate care delivered by a dedicated pediatric professional.</p>
+      </div>
+      <div class="doctor-card-wrap" data-aos="fade-up" data-aos-delay="80">
+        <div class="doctor-card">
+          <div class="doctor-avatar-wrap">
+            <div class="doctor-avatar doctor-avatar-logo">
+              <img src="doctor.jpg" alt="Dr. Ranganathan T"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+              <div class="doctor-avatar-fallback"><i class="fas fa-user-md"></i></div>
+            </div>
+            <div class="doctor-badge-status"><i class="fas fa-circle"></i> Available</div>
+          </div>
+          <div class="doctor-info">
+            <h3 class="doctor-name">Dr. Ranganathan T</h3>
+            <div class="doctor-quals">
+              <span class="qual-badge">MBBS</span>
+              <span class="qual-badge">MD (Paediatrics)</span>
+              <span class="qual-badge">PGPN (Boston)</span>
+            </div>
+            <p class="doctor-bio">Dedicated and compassionate Paediatrician with expertise in evidence-based child healthcare, neonatal care, preventive medicine, nutrition, and developmental assessment. Committed to providing the highest standard of care for children and families.</p>
+            <div class="doctor-specs">
+              <h4><i class="fas fa-stethoscope"></i> Specializations</h4>
+              <div class="spec-grid">
+                <div class="spec-item"><i class="fas fa-baby"></i> Child Specialist</div>
+                <div class="spec-item"><i class="fas fa-user-md"></i> General Physician</div>
+                <div class="spec-item"><i class="fas fa-heart-pulse"></i> Neonatal Care</div>
+                <div class="spec-item"><i class="fas fa-apple-alt"></i> Child Nutrition</div>
+                <div class="spec-item"><i class="fas fa-syringe"></i> Vaccination</div>
+                <div class="spec-item"><i class="fas fa-brain"></i> Development Assessment</div>
+                <div class="spec-item"><i class="fas fa-chart-line"></i> Growth Monitoring</div>
+                <div class="spec-item"><i class="fas fa-ambulance"></i> Pediatric Emergency</div>
+              </div>
+            </div>
+            <div class="doctor-langs">
+              <h4><i class="fas fa-language"></i> Languages</h4>
+              <span class="lang-tag"><i class="fas fa-globe"></i> English</span>
+              <span class="lang-tag"><i class="fas fa-globe"></i> Tamil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services-section section" id="services" aria-label="Our Medical Services">
+    <div class="container">
+      <div class="section-header centered" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-heartbeat"></i> Services</span>
+        <h2 class="section-title">Our Medical <span>Services</span></h2>
+        <p class="section-subtitle">Comprehensive healthcare solutions designed for children and families.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0" tabindex="0">
+          <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+          <h3>General Consultation</h3>
+          <p>Comprehensive general medical consultation for all ages with personalized care and treatment plans.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80" tabindex="0">
+          <div class="service-icon"><i class="fas fa-baby"></i></div>
+          <h3>Child Specialist</h3>
+          <p>Dedicated pediatric care addressing all health concerns from infancy through adolescence.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="160" tabindex="0">
+          <div class="service-icon"><i class="fas fa-syringe"></i></div>
+          <h3>Vaccination</h3>
+          <p>Complete immunization schedule following national guidelines to protect your child from diseases.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0" tabindex="0">
+          <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Growth Monitoring</h3>
+          <p>Regular tracking of height, weight, and developmental milestones for optimal child growth.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80" tabindex="0">
+          <div class="service-icon"><i class="fas fa-apple-alt"></i></div>
+          <h3>Nutrition Guidance</h3>
+          <p>Expert dietary advice and nutritional planning tailored to your child's age and health needs.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="160" tabindex="0">
+          <div class="service-icon"><i class="fas fa-heart-pulse"></i></div>
+          <h3>Neonatal Care</h3>
+          <p>Specialized care for newborns ensuring healthy development from the very first days of life.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0" tabindex="0">
+          <div class="service-icon"><i class="fas fa-ambulance"></i></div>
+          <h3>Pediatric Emergency</h3>
+          <p>Prompt and skilled emergency care for acute pediatric conditions with swift response.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80" tabindex="0">
+          <div class="service-icon"><i class="fas fa-brain"></i></div>
+          <h3>Development Assessment</h3>
+          <p>Thorough evaluation of cognitive, motor, and social developmental milestones in children.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="160" tabindex="0">
+          <div class="service-icon"><i class="fas fa-shield-heart"></i></div>
+          <h3>Preventive Healthcare</h3>
+          <p>Proactive health measures including screenings, check-ups, and lifestyle counseling for long-term wellness.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="why-section section" id="why-us" aria-label="Why Choose Pavizhan Clinic">
+    <div class="container">
+      <div class="section-header centered on-dark" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-trophy"></i> Why Choose Us</span>
+        <h2 class="section-title">Why Families <span>Trust Us</span></h2>
+        <p class="section-subtitle">We go beyond treatment — we build lasting relationships with every family we care for.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="0" tabindex="0">
+          <div class="why-icon"><i class="fas fa-user-md"></i></div>
+          <h3>Experienced Pediatric Care</h3>
+          <p>Years of specialized experience in pediatrics with advanced qualifications from leading institutions.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="80" tabindex="0">
+          <div class="why-icon"><i class="fas fa-heart"></i></div>
+          <h3>Patient-Centered Treatment</h3>
+          <p>Every consultation is tailored to the individual patient's needs, ensuring personalized care.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="160" tabindex="0">
+          <div class="why-icon"><i class="fas fa-microscope"></i></div>
+          <h3>Evidence-Based Practice</h3>
+          <p>Treatment protocols grounded in the latest medical research and clinical guidelines.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="240" tabindex="0">
+          <div class="why-icon"><i class="fas fa-child-reaching"></i></div>
+          <h3>Child-Friendly Environment</h3>
+          <p>A warm, welcoming clinic designed to make children feel comfortable and at ease.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="0" tabindex="0">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h3>Affordable Consultation</h3>
+          <p>Quality healthcare made accessible with transparent and reasonable consultation fees.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="80" tabindex="0">
+          <div class="why-icon"><i class="fas fa-hand-holding-heart"></i></div>
+          <h3>Compassionate Care</h3>
+          <p>We treat every patient with empathy, kindness, and genuine concern for their well-being.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="160" tabindex="0">
+          <div class="why-icon"><i class="fas fa-hospital"></i></div>
+          <h3>Modern Facilities</h3>
+          <p>Well-equipped clinic with modern medical tools for accurate diagnosis and treatment.</p>
+        </div>
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="240" tabindex="0">
+          <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Trusted Healthcare</h3>
+          <p>Hundreds of families have placed their trust in us for consistent, reliable medical care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery-section section" id="gallery" aria-label="Clinic Gallery">
+    <div class="container">
+      <div class="section-header centered" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-images"></i> Gallery</span>
+        <h2 class="section-title">Our <span>Clinic</span></h2>
+        <p class="section-subtitle">A glimpse into our child-friendly, modern medical facility.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="gallery-img-wrap">
+            <img src="gallery-reception.jpg"
+                 alt="Clinic Reception Area" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Reception+Area'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-door-open"></i> Reception Area</div>
+        </div>
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="gallery-img-wrap">
+            <img src="gallery-consultation.jpg"
+                 alt="Doctor Consultation Room" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Consultation+Room'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-user-md"></i> Consultation Room</div>
+        </div>
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="gallery-img-wrap">
+            <img src="https://img.freepik.com/free-vector/pediatrician-examining-baby-mother_23-2148787345.jpg"
+                 alt="Pediatric Examination" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Pediatric+Care'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-baby"></i> Pediatric Examination</div>
+        </div>
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="gallery-img-wrap">
+            <img src="https://img.freepik.com/free-vector/vaccination-concept-illustration_114360-1515.jpg"
+                 alt="Vaccination Services" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Vaccination'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-syringe"></i> Vaccination</div>
+        </div>
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="gallery-img-wrap">
+            <img src="gallery-neonatal.jpg"
+                 alt="Neonatal Care Unit" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Neonatal+Care'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-heart-pulse"></i> Neonatal Care</div>
+        </div>
+        <div class="gallery-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="gallery-img-wrap">
+            <img src="https://img.freepik.com/free-vector/happy-family-with-kids-concept_23-2148462700.jpg"
+                 alt="Happy Families at Our Clinic" loading="lazy"
+                 onerror="this.src='https://placehold.co/400x300/0A5C5C/FFFFFF?text=Happy+Families'" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-caption"><i class="fas fa-users"></i> Happy Families</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section section" id="contact" aria-label="Contact Pavizhan Clinic">
+    <div class="container">
+      <div class="section-header centered on-dark" data-aos="fade-up">
+        <span class="section-tag"><i class="fas fa-envelope"></i> Contact Us</span>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-subtitle">We're here for you. Reach out to us anytime during working hours.</p>
+      </div>
+      <div class="contact-grid">
+
+        <!-- LEFT: Info Panel -->
+        <div class="contact-info-panel" data-aos="fade-right">
+
+          <!-- Clinic identity header -->
+          <div class="contact-clinic-header">
+            <div class="contact-logo-circle">
+              <img src="logo.png" alt="Pavizhan Clinic Logo"
+                   onerror="this.style.display='none';this.parentElement.nextElementSibling.style.display='flex'" />
+            </div>
+            <div class="contact-logo-circle-fallback"><i class="fas fa-stethoscope"></i></div>
+            <div class="contact-clinic-name">
+              <h3>Pavizhan Child &amp; General Clinic</h3>
+              <span>Expert Pediatric &amp; General Care</span>
+            </div>
+          </div>
+
+          <!-- Contact rows -->
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Phone</span>
+                <a href="tel:+919092559911" class="contact-row-value">+91 90925 59911</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">WhatsApp</span>
+                <a href="https://wa.me/919092559911" target="_blank" rel="noopener noreferrer" class="contact-row-value">+91 90925 59911</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="fab fa-instagram"></i></div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Instagram</span>
+                <a href="https://www.instagram.com/pavizhan_child_general_clinic_/" target="_blank" rel="noopener noreferrer" class="contact-row-value">@pavizhan_child_general_clinic_</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Email</span>
+                <a href="mailto:pavizhanchildgeneralclinic@gmail.com" class="contact-row-value">pavizhanchildgeneralclinic@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="fas fa-clock"></i></div>
+              <div class="contact-row-text">
+                <span class="contact-row-label">Working Hours</span>
+                <span class="contact-row-value">Mon – Sat: 9:00 AM – 8:00 PM</span>
+                <span class="emergency-tag"><i class="fas fa-ambulance"></i> Sunday: Emergency Consultation</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA buttons -->
+          <div class="contact-cta-row">
+            <a href="tel:+919092559911" class="btn btn-primary" aria-label="Call the clinic">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/919092559911?text=Hello%20Doctor%2C%0AI%20would%20like%20to%20book%20an%20appointment."
+               target="_blank" class="btn btn-whatsapp" aria-label="Chat on WhatsApp">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+
+        </div><!-- /contact-info-panel -->
+
+        <!-- RIGHT: Map Panel -->
+        <div class="contact-map-panel" data-aos="fade-left">
+          <div class="map-card">
+            <div class="map-header">
+              <div class="map-header-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Find Us</strong>
+                <span>Puliyampatti, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="map-embed-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=Pavizhan+Child+General+Clinic+Puliyampatti&output=embed"
+                width="100%" height="220" style="border:0;" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Pavizhan Clinic Location">
+              </iframe>
+            </div>
+            <a href="https://maps.app.goo.gl/6zKnVtTwqN4QjaN97" target="_blank" rel="noopener noreferrer" class="map-directions-btn">
+              <i class="fas fa-directions"></i> Get Directions on Google Maps
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="logo.png" alt="Pavizhan Clinic Logo" class="footer-logo-img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="footer-logo-icon-fallback"><i class="fas fa-stethoscope"></i></div>
+            <div>
+              <span class="footer-logo-main">Pavizhan</span>
+              <span class="footer-logo-sub">Child & General Clinic</span>
+            </div>
+          </div>
+          <p class="footer-tagline">"Caring for Every Generation with Compassion and Excellence"</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/pavizhan_child_general_clinic_/" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="Pavizhan Clinic on Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/919092559911" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+919092559911" class="social-btn phone" aria-label="Call Clinic">
+              <i class="fas fa-phone"></i>
+            </a>
+            <a href="https://maps.app.goo.gl/6zKnVtTwqN4QjaN97" target="_blank" rel="noopener noreferrer" class="social-btn maps" aria-label="Find on Google Maps">
+              <i class="fas fa-map-marker-alt"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#doctor">Doctor</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Child Specialist</a></li>
+            <li><a href="#services">Vaccination</a></li>
+            <li><a href="#services">Neonatal Care</a></li>
+            <li><a href="#services">Growth Monitoring</a></li>
+            <li><a href="#services">Nutrition Guidance</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+919092559911">+91 90925 59911</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/919092559911" target="_blank">+91 90925 59911</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/pavizhan_child_general_clinic_/" target="_blank">@pavizhan_child_general_clinic_</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Sat: 9AM – 8PM</span>
+          </div>
+          <div class="footer-contact-item emergency">
+            <i class="fas fa-ambulance"></i>
+            <span>Sunday: Emergency Only</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Pavizhan Child &amp; General Clinic. All Rights Reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#E07B6A;"></i> for better child healthcare.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING BUTTONS ===== -->
+  <div class="floating-buttons" aria-label="Quick contact buttons">
+    <a href="https://wa.me/919092559911?text=Hello%20Doctor%2C%0AI%20would%20like%20to%20book%20an%20appointment."
+       target="_blank" class="float-btn whatsapp-float" aria-label="WhatsApp us" rel="noopener noreferrer">
+      <i class="fab fa-whatsapp"></i>
+      <span class="float-tooltip">WhatsApp</span>
+    </a>
+    <a href="tel:+919092559911" class="float-btn call-float" aria-label="Call us now">
+      <i class="fas fa-phone"></i>
+      <span class="float-tooltip">Call Now</span>
+    </a>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox-overlay" id="lightbox" role="dialog" aria-label="Image lightbox">
+    <img id="lightboxImg" src="" alt="" />
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

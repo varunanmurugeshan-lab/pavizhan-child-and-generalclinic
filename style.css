@@ -185,7 +185,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hamburger {
   display: none; flex-direction: column; gap: 5px; padding: 8px;
   border-radius: var(--r-sm); background: var(--teal-pale);
+  transition: background 0.2s;
 }
+.hamburger:hover { background: var(--teal-soft, #c8e8e8); }
 .hamburger span { display: block; width: 20px; height: 2px; background: var(--teal-dark); border-radius: 2px; transition: transform 0.25s, opacity 0.25s; }
 .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .hamburger.active span:nth-child(2) { opacity: 0; }
@@ -625,15 +627,29 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .nav-cta { display: none; }
   .hamburger { display: flex; }
   .nav-links {
-    position: fixed; inset: 0;
-    background: var(--white);
+    position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: var(--navy);
     flex-direction: column; align-items: center; justify-content: center;
-    gap: 4px; z-index: 850;
-    opacity: 0; visibility: hidden; transition: opacity 0.22s;
+    gap: 0; z-index: 950;
+    opacity: 0; visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
   }
   .nav-links.open { opacity: 1; visibility: visible; }
-  .nav-link { font-size: 1.2rem; padding: 14px 28px; }
-  .nav-link::after { bottom: 8px; }
+  .nav-links li { width: 100%; text-align: center; }
+  .nav-link {
+    display: block; width: 100%;
+    font-size: 1.25rem; font-weight: 700;
+    padding: 16px 32px; color: rgba(255,255,255,0.85);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    transition: background 0.18s, color 0.18s;
+  }
+  .nav-link:hover, .nav-link.active {
+    color: #A8E6E6;
+    background: rgba(255,255,255,0.05);
+  }
+  .nav-link::after { display: none; }
+  /* Hamburger lines white when menu open */
+  .hamburger.active span { background: var(--white); }
 
   /* Hero */
   .hero { padding: 56px 0 88px; }

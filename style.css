@@ -166,8 +166,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .logo-main { font-family: var(--font-head); font-weight: 600; color: var(--ink); font-size: 1.12rem; }
 .logo-sub { font-size: 0.62rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
 
-/* Hide nav icons on desktop — plain text only */
-.nav-link i { display: none; }
+/* Show small icons next to nav text on desktop */
+.nav-link i { display: inline-block; color: var(--teal); font-size: 0.78rem; margin-right: 3px; }
 
 .nav-links { display: flex; align-items: center; gap: 0; }
 .nav-link {

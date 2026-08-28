@@ -166,6 +166,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .logo-main { font-family: var(--font-head); font-weight: 600; color: var(--ink); font-size: 1.12rem; }
 .logo-sub { font-size: 0.62rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
 
+/* Hide nav icons on desktop — plain text only */
+.nav-link i { display: none; }
+
 .nav-links { display: flex; align-items: center; gap: 0; }
 .nav-link {
   padding: 8px 12px; border-radius: var(--r-sm);
@@ -627,10 +630,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .nav-cta { display: none; }
   .hamburger { display: flex; }
 
-  /* Dropdown panel — slides down from top-right under the navbar */
+  /* Dropdown panel — slides down under the navbar */
   .nav-links {
     position: fixed;
-    top: 66px;          /* height of navbar */
+    top: 66px;
     right: 0;
     left: 0;
     background: #FFFFFF;
@@ -640,24 +643,23 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
     z-index: 950;
     box-shadow: 0 8px 32px rgba(10,30,50,0.18);
     border-top: 2px solid var(--teal-pale);
-    /* Hidden state */
     max-height: 0;
     overflow: hidden;
     visibility: hidden;
     transition: max-height 0.32s ease, visibility 0.32s ease;
     padding: 0;
   }
-  /* Open state */
   .nav-links.open {
     max-height: 600px;
     visibility: visible;
     padding: 8px 0 12px;
   }
 
-  /* Each list item full width */
   .nav-links li { width: 100%; }
 
-  /* Nav links — left-aligned with icon */
+  /* Show icons in mobile menu */
+  .nav-link i { display: inline-block; }
+
   .nav-link {
     display: flex; align-items: center; gap: 14px;
     width: 100%; padding: 14px 24px;
@@ -669,11 +671,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   .nav-link:hover, .nav-link.active { background: var(--teal-pale); color: var(--teal-dark); }
   .nav-link::after { display: none; }
 
-  /* Book appointment CTA inside menu */
-  .nav-mobile-cta { padding: 14px 20px 4px; border-bottom: none; }
-  .nav-mobile-cta .btn { width: 100%; justify-content: center; font-size: 0.95rem; }
-
-  /* Hamburger lines — dark green */
+  /* Hamburger animation */
   .hamburger span { background: var(--teal-dark); }
   .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .hamburger.active span:nth-child(2) { opacity: 0; }

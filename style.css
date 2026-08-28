@@ -626,30 +626,58 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   /* Navbar — hide links & CTA, show hamburger */
   .nav-cta { display: none; }
   .hamburger { display: flex; }
+
+  /* Dropdown panel — slides down from top-right under the navbar */
   .nav-links {
-    position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-    background: var(--navy);
-    flex-direction: column; align-items: center; justify-content: center;
-    gap: 0; z-index: 950;
-    opacity: 0; visibility: hidden;
-    transition: opacity 0.25s ease, visibility 0.25s ease;
+    position: fixed;
+    top: 66px;          /* height of navbar */
+    right: 0;
+    left: 0;
+    background: #FFFFFF;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    z-index: 950;
+    box-shadow: 0 8px 32px rgba(10,30,50,0.18);
+    border-top: 2px solid var(--teal-pale);
+    /* Hidden state */
+    max-height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.32s ease, visibility 0.32s ease;
+    padding: 0;
   }
-  .nav-links.open { opacity: 1; visibility: visible; }
-  .nav-links li { width: 100%; text-align: center; }
+  /* Open state */
+  .nav-links.open {
+    max-height: 600px;
+    visibility: visible;
+    padding: 8px 0 12px;
+  }
+
+  /* Each list item full width */
+  .nav-links li { width: 100%; }
+
+  /* Nav links — left-aligned with icon */
   .nav-link {
-    display: block; width: 100%;
-    font-size: 1.25rem; font-weight: 700;
-    padding: 16px 32px; color: rgba(255,255,255,0.85);
-    border-bottom: 1px solid rgba(255,255,255,0.06);
-    transition: background 0.18s, color 0.18s;
+    display: flex; align-items: center; gap: 14px;
+    width: 100%; padding: 14px 24px;
+    font-size: 1rem; font-weight: 700; color: var(--ink);
+    border-bottom: 1px solid var(--teal-pale);
+    transition: background 0.15s, color 0.15s;
   }
-  .nav-link:hover, .nav-link.active {
-    color: #A8E6E6;
-    background: rgba(255,255,255,0.05);
-  }
+  .nav-link i { color: var(--teal); font-size: 1rem; width: 18px; text-align: center; }
+  .nav-link:hover, .nav-link.active { background: var(--teal-pale); color: var(--teal-dark); }
   .nav-link::after { display: none; }
-  /* Hamburger lines white when menu open */
-  .hamburger.active span { background: var(--white); }
+
+  /* Book appointment CTA inside menu */
+  .nav-mobile-cta { padding: 14px 20px 4px; border-bottom: none; }
+  .nav-mobile-cta .btn { width: 100%; justify-content: center; font-size: 0.95rem; }
+
+  /* Hamburger lines — dark green */
+  .hamburger span { background: var(--teal-dark); }
+  .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
   /* Hero */
   .hero { padding: 56px 0 88px; }

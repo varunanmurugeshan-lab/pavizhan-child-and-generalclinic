@@ -346,8 +346,15 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .doctor-badge-status i { font-size: 0.45rem; color: #22C55E; }
 .doctor-name { font-family: var(--font-head); font-size: 1.8rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
-.doctor-quals { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
+.doctor-quals { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; }
 .qual-badge { color: var(--teal-dark); background: var(--teal-pale); padding: 4px 12px; border-radius: var(--r-full); font-size: 0.77rem; font-weight: 800; border: 1px solid rgba(10,92,92,0.2); }
+.doctor-reg {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.8rem; font-weight: 700; color: var(--muted);
+  margin-bottom: 18px;
+}
+.doctor-reg i { color: var(--teal); }
+.doctor-reg strong { color: var(--teal-dark); }
 .doctor-bio { color: var(--body-text); margin-bottom: 24px; line-height: 1.8; }
 .doctor-specs h4, .doctor-langs h4 { font-size: 0.74rem; font-weight: 800; color: var(--ink); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; text-transform: uppercase; letter-spacing: 0.08em; }
 .doctor-specs h4 i, .doctor-langs h4 i { color: var(--teal); }
@@ -571,6 +578,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .float-btn:hover .float-tooltip { opacity: 1; }
 .whatsapp-float { background: #25D366; color: var(--white); }
 .call-float { background: var(--teal); color: var(--white); }
+.location-float { background: #E53935; color: var(--white); }
 
 /* ===== BACK TO TOP ===== */
 .back-to-top { position: fixed; bottom: 24px; left: 20px; width: 44px; height: 44px; border-radius: 50%; background: var(--white); color: var(--teal); box-shadow: var(--shadow-md); z-index: 800; border: 2px solid var(--teal-pale); display: flex; align-items: center; justify-content: center; font-size: 1rem; opacity: 0; visibility: hidden; transition: opacity 0.2s, transform 0.2s; }

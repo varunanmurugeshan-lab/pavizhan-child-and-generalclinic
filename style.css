@@ -597,6 +597,104 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .lightbox-close { position: absolute; top: 18px; right: 18px; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,0.12); color: var(--white); font-size: 1.1rem; display: flex; align-items: center; justify-content: center; transition: background 0.2s; }
 .lightbox-close:hover { background: rgba(255,255,255,0.22); }
 
+/* ===== BOOKING MODAL ===== */
+.booking-modal-overlay {
+  position: fixed; inset: 0; z-index: 9990;
+  background: rgba(13, 31, 45, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+.booking-modal-overlay.active { opacity: 1; visibility: visible; }
+
+.booking-modal {
+  position: relative; width: 100%; max-width: 480px; max-height: 92vh; overflow-y: auto;
+  background: var(--white);
+  border-radius: var(--r-xl);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 34px 30px 28px;
+  transform: translateY(14px) scale(0.98);
+  transition: transform 0.22s ease;
+}
+.booking-modal-overlay.active .booking-modal { transform: translateY(0) scale(1); }
+.booking-modal::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--grad-teal);
+}
+
+.booking-modal-close {
+  position: absolute; top: 16px; right: 16px;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--teal-pale); color: var(--teal-dark);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.95rem; transition: background 0.18s, color 0.18s;
+}
+.booking-modal-close:hover { background: var(--teal); color: var(--white); }
+
+.booking-modal-header { margin-bottom: 22px; padding-right: 28px; }
+.booking-modal-badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; padding: 5px 12px;
+  border-radius: var(--r-full); margin-bottom: 10px;
+  background: var(--teal-pale); color: var(--teal-dark);
+}
+.booking-modal-title {
+  font-family: var(--font-head); font-size: 1.55rem; font-weight: 600;
+  color: var(--ink); line-height: 1.25; margin-bottom: 6px;
+}
+.booking-modal-subtitle { font-size: 0.9rem; color: var(--muted); line-height: 1.55; }
+
+.booking-form { display: flex; flex-direction: column; gap: 16px; }
+.booking-field { display: flex; flex-direction: column; gap: 6px; }
+.booking-field label { font-size: 0.85rem; font-weight: 700; color: var(--ink); }
+.required-star { color: var(--red); }
+
+.booking-input-wrap {
+  position: relative; display: flex; align-items: center;
+}
+.booking-input-wrap i {
+  position: absolute; left: 14px; color: var(--teal); font-size: 0.92rem; pointer-events: none;
+}
+.booking-textarea-wrap { align-items: flex-start; }
+.booking-textarea-wrap i { top: 13px; }
+
+.booking-input-wrap input,
+.booking-input-wrap textarea {
+  width: 100%; font-family: var(--font-body); font-size: 0.95rem;
+  color: var(--ink); background: var(--off-white);
+  border: 1.5px solid var(--border); border-radius: var(--r-md);
+  padding: 11px 14px 11px 40px;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.booking-input-wrap textarea { resize: vertical; min-height: 88px; line-height: 1.55; }
+.booking-input-wrap input::placeholder,
+.booking-input-wrap textarea::placeholder { color: var(--muted); opacity: 0.8; }
+.booking-input-wrap input:focus,
+.booking-input-wrap textarea:focus {
+  outline: none; border-color: var(--teal); background: var(--white);
+  box-shadow: 0 0 0 3px rgba(13, 115, 115, 0.14);
+}
+.booking-field.has-error .booking-input-wrap input,
+.booking-field.has-error .booking-input-wrap textarea {
+  border-color: var(--red);
+}
+.booking-error {
+  font-size: 0.78rem; font-weight: 700; color: var(--red); min-height: 1em;
+}
+
+.booking-clinic-note {
+  display: flex; align-items: center; gap: 9px;
+  padding: 10px 13px; border-radius: var(--r-sm);
+  background: var(--teal-xpale); border: 1px solid var(--border);
+  font-size: 0.8rem; font-weight: 700; color: var(--teal-dark);
+}
+.booking-clinic-note i { color: var(--teal); flex-shrink: 0; }
+.booking-submit-btn { margin-top: 2px; }
+
 /* ===== AOS ===== */
 [data-aos] { opacity: 0; transition: opacity 0.5s ease, transform 0.5s ease; transform: translateY(18px); }
 [data-aos="fade-left"] { transform: translateX(18px); }
@@ -777,6 +875,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
   /* Section headings */
   .section-title { font-size: 1.55rem; }
+
+  /* Booking modal */
+  .booking-modal { padding: 26px 18px 22px; border-radius: var(--r-lg); }
+  .booking-modal-title { font-size: 1.35rem; }
 }
 
 /* ============================================================

@@ -133,11 +133,132 @@ if (lightbox && lightboxImg && lightboxClose) {
 }
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'Escape') {
+    if (lightbox && lightbox.classList.contains('active')) closeLightbox();
+    if (bookingModal && bookingModal.classList.contains('active')) closeBookingModal();
+  }
 });
 
 function closeLightbox() {
-  if (lightbox) { lightbox.classList.remove('active'); document.body.style.overflow = ''; }
+  if (lightbox && lightbox.classList.contains('active')) {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+}
+
+/* ============================================================
+   APPOINTMENT BOOKING MODAL (ONLINE BOOKING FOR OFFLINE CONSULTATION)
+   ============================================================ */
+const CLINIC_WHATSAPP_NUMBER = '919092559911';
+const bookingModal      = document.getElementById('bookingModal');
+const bookingModalClose = document.getElementById('bookingModalClose');
+const bookingForm       = document.getElementById('bookingForm');
+const patientNameInput  = document.getElementById('patientName');
+const patientCauseInput = document.getElementById('patientCause');
+const patientNameError  = document.getElementById('patientNameError');
+const patientCauseError = document.getElementById('patientCauseError');
+let lastBookingTrigger  = null;
+
+function setFieldError(inputEl, errorEl, message) {
+  const fieldWrap = inputEl ? inputEl.closest('.booking-field') : null;
+  if (fieldWrap) fieldWrap.classList.toggle('has-error', Boolean(message));
+  if (errorEl) errorEl.textContent = message;
+}
+
+function openBookingModal(triggerEl) {
+  if (!bookingModal) return;
+  lastBookingTrigger = triggerEl || null;
+  if (navLinksMenu && navLinksMenu.classList.contains('open')) closeNav();
+  setFieldError(patientNameInput, patientNameError, '');
+  setFieldError(patientCauseInput, patientCauseError, '');
+  bookingModal.classList.add('active');
+  bookingModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  if (patientNameInput) setTimeout(() => patientNameInput.focus(), 50);
+}
+
+function closeBookingModal() {
+  if (!bookingModal || !bookingModal.classList.contains('active')) return;
+  bookingModal.classList.remove('active');
+  bookingModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  if (lastBookingTrigger) {
+    lastBookingTrigger.focus();
+    lastBookingTrigger = null;
+  }
+}
+
+if (bookingModal) {
+  document.querySelectorAll('[data-book-appointment]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openBookingModal(btn);
+    });
+  });
+
+  if (bookingModalClose) {
+    bookingModalClose.addEventListener('click', closeBookingModal);
+  }
+
+  bookingModal.addEventListener('click', (e) => {
+    if (e.target === bookingModal) closeBookingModal();
+  });
+
+  [
+    [patientNameInput, patientNameError],
+    [patientCauseInput, patientCauseError],
+  ].forEach(([inputEl, errorEl]) => {
+    if (!inputEl) return;
+    inputEl.addEventListener('input', () => {
+      if (inputEl.value.trim()) setFieldError(inputEl, errorEl, '');
+    });
+  });
+
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name  = patientNameInput ? patientNameInput.value.trim() : '';
+      const cause = patientCauseInput ? patientCauseInput.value.trim() : '';
+
+      setFieldError(patientNameInput, patientNameError, name ? '' : 'Please enter the patient name.');
+      setFieldError(patientCauseInput, patientCauseError, cause ? '' : 'Please enter the cause for consultation.');
+
+      if (!name) {
+        if (patientNameInput) patientNameInput.focus();
+        return;
+      }
+      if (!cause) {
+        if (patientCauseInput) patientCauseInput.focus();
+        return;
+      }
+
+      const message =
+        `*Appointment Booking — Pavizhan Child & General Clinic*\n\n` +
+        `Hello Doctor,\n` +
+        `I would like to book an offline consultation appointment.\n\n` +
+        `• *Consultation Mode:* Offline (In-Clinic)\n` +
+        `• *Patient Name:* ${name}\n` +
+        `• *Cause:* ${cause}\n\n` +
+        `Please confirm the appointment slot. Thank you!`;
+      const whatsappUrl = `https://wa.me/${CLINIC_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+      bookingForm.reset();
+      closeBookingModal();
+
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile) {
+        window.location.href = whatsappUrl;
+      } else {
+        // Avoid passing 'noopener' in windowFeatures because browsers return null for it even when the tab opens.
+        const opened = window.open(whatsappUrl, '_blank');
+        if (opened) {
+          opened.opener = null;
+        } else {
+          window.location.href = whatsappUrl;
+        }
+      }
+    });
+  }
 }
 
 /* ============================================================
